@@ -1,119 +1,139 @@
 <div align="center">
 
-<img src="assets/pink-cosmic-loop.gif" width="100%" alt="Animated pink and violet cosmic galaxy banner" />
+<img src="assets/banner.svg" alt="Bannière Fatima Ezzahra" width="100%"/>
 
-# ✨ Fatima Ezzahra IDBELLA
+<a href="https://github.com/Fatimazahra-Idbella">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=F472B6&center=true&vCenter=true&width=720&lines=Bienvenue+dans+mon+univers+%E2%9C%A8;Ing%C3%A9nieure+SIG+%26+G%C3%A9omatique+%F0%9F%8C%8D;Web+g%C3%A9ospatial+%C2%B7+Robotique+mobile+%F0%9F%A4%96;Astrophile%2C+je+regarde+les+%C3%A9toiles+%F0%9F%94%AD;%22Simply+lovely.%22+%E2%80%94+Max+Verstappen+%F0%9F%8F%81" alt="Typing SVG"/>
+</a>
 
-### Software Engineer · Full-Stack Developer · GIS Engineer
-
-**Building useful things, exploring bold ideas, and chasing the stars.** 🚀
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fatima-ezzahra-idbella/)
-[![GitHub](https://img.shields.io/badge/GitHub-Fatimazahra--Idbella-181717?style=for-the-badge&logo=github)](https://github.com/Fatimazahra-Idbella)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4AAA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adblafatmtalzhra@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/fatima-ezzahra-idbella/"><img src="https://img.shields.io/badge/LinkedIn-f472b6?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:adblafatmtalzhra@gmail.com"><img src="https://img.shields.io/badge/Email-c084fc?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://github.com/Fatimazahra-Idbella"><img src="https://img.shields.io/badge/GitHub-a855f7?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Fatimazahra-Idbella&label=Visiteurs&color=f472b6&style=for-the-badge"/>
+</p>
 
 </div>
 
 ---
 
-## 🌸 About Me
+## 👩‍💻 À propos
 
-I'm a State Engineer graduate from **École Hassania des Travaux Publics (EHTP)**, specializing in **Geographic Information Systems (GIS)**, with a strong interest in software engineering and full-stack development.
+> *« Cartographier le monde, coder l'avenir, et rester curieuse jusqu'aux étoiles. »*
 
-I enjoy turning ideas into practical digital solutions — from responsive web interfaces and backend services to geospatial platforms, mapping tools, and data-driven applications. I value continuous learning, thoughtful collaboration, and building technology that solves real problems.
+- 🎓 Ingénieure **SIG & géomatique**, diplômée de l'**École Hassania des Travaux Publics (EHTP)**
+- 🌍 Je construis des **plateformes web géospatiales** (SIG, 3D, jumeaux numériques)
+- 🤖 Je travaille aussi sur la **robotique mobile autonome** (ROS 2 / Gazebo)
+- 💼 Expériences : **Ants Networking**, **OCP**
+- 📫 Contact : [adblafatmtalzhra@gmail.com](mailto:adblafatmtalzhra@gmail.com)
+- ⚡ Fun fact : astrophile, je me demande souvent si le code tournera encore dans une autre galaxie 🚀
 
-When I'm away from the code, you'll probably find me looking at the night sky, following a Formula 1 race, playing a game of chess, or discovering something new.
+---
 
-> *Code with curiosity. Build with purpose. Keep exploring.* 💗
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-
-**Frontend & Mobile**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Backend & Architecture**
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-6E40C9?style=flat-square)
-
-**Databases, GIS & Tools**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-2E7D32?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![GeoServer](https://img.shields.io/badge/GeoServer-4B8B3B?style=flat-square)
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
-![OpenLayers](https://img.shields.io/badge/OpenLayers-1F6B75?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-## 🚀 Selected Projects
-
-| Project | What it is |
-|---|---|
-| **SATMonitor** | A satellite-based platform for monitoring surface water, combining web interfaces, dashboards, backend services, APIs, and geospatial data. |
-| **INFRAPULSE** | A web application for public asset management, including asset inventory, mapping, maintenance planning, and geolocated information. |
-| **GeoLand** | A full-stack land-management platform built with a microservices approach, Spring Boot, Angular, GeoServer, and PostGIS. |
-| **Sadaka** | A web and mobile donation-management application built with React Native, Java, and Spring Boot. |
-
-## 📊 GitHub Overview
+## 🛠️ Stack technique
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Fatimazahra-Idbella&show_icons=true&theme=tokyonight&hide_border=true&title_color=ff79c6&icon_color=bd93f9" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fatimazahra-Idbella&layout=compact&theme=tokyonight&hide_border=true&title_color=ff79c6" alt="Most used languages" />
+**💻 Langages**<br>
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,python,java,js,php,html,css&theme=dark" /><br><br>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Fatimazahra-Idbella&theme=tokyonight&hide_border=true&ring=ff79c6&fire=ff79c6&currStreakLabel=ff79c6" alt="GitHub contribution streak" />
+**🧩 Frameworks & bibliothèques**<br>
+<img src="https://skillicons.dev/icons?i=angular,react,nodejs,express,laravel,dotnet,django,flutter,spring&theme=dark" /><br><br>
+
+**🗄️ Bases de données**<br>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,oracle,mongodb&theme=dark" /><br><br>
+
+**☁️ DevOps & Cloud**<br>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,git,github,gitlab,azure&theme=dark" /><br><br>
+
+**🎨 Design & outils**<br>
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,postman,latex&theme=dark" /><br><br>
+
+**🛰️ SIG & géomatique**<br>
+<img src="https://img.shields.io/badge/ArcGIS_Pro-f472b6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/QGIS-c084fc?style=for-the-badge&logo=qgis&logoColor=white"/>
+<img src="https://img.shields.io/badge/GeoServer-f9a8d4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PostGIS-a855f7?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Leaflet-f472b6?style=for-the-badge&logo=leaflet&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenLayers-c084fc?style=for-the-badge&logo=openlayers&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cesium-f9a8d4?style=for-the-badge&logo=cesium&logoColor=white"/>
+<img src="https://img.shields.io/badge/FME-a855f7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ENVI-f472b6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AutoCAD-c084fc?style=for-the-badge&logo=autodesk&logoColor=white"/><br><br>
+
+**🧠 Données & IA**<br>
+<img src="https://img.shields.io/badge/Machine_Learning-f472b6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NLP-c084fc?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLM-f9a8d4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Big_Data-a855f7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Cloudera-f472b6?style=for-the-badge&logo=cloudera&logoColor=white"/><br><br>
+
+**📐 Méthodes & modélisation**<br>
+<img src="https://img.shields.io/badge/UML-c084fc?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Agile-f472b6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Scrum-f9a8d4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BIM-a855f7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Digital_Twin-f472b6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Revit-c084fc?style=for-the-badge&logo=autodesk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Keycloak-f9a8d4?style=for-the-badge&logo=keycloak&logoColor=white"/>
 
 </div>
 
-## 🌌 Beyond the Code
+---
 
-A few things that keep me curious and motivated:
-
-- 🌠 **Astronomy & space** — fascinated by the universe, galaxies, and everything we have yet to discover.
-- 🏎️ **Formula 1** — cheering for **Oracle Red Bull Racing**, following **Max Verstappen**, and appreciating Ferrari's racing heritage.
-- ♟️ **Chess & games** — learning, experimenting, and enjoying a good strategic challenge.
-- 🥊 **UFC** — following the sport and admiring **Islam Makhachev**.
-- 💪 **Bodybuilding & fitness** — discipline, consistency, and progress.
-- 💼 **Business & freelancing** — interested in entrepreneurship, independent projects, and how ideas become value.
-- 📚 **Lifelong learning** — always exploring new tools, fields, and perspectives.
-
-## 💌 Let's Connect
-
-I'm always happy to connect with people who enjoy technology, exchanging ideas, and building meaningful projects.
-
-- **LinkedIn:** [fatima-ezzahra-idbella](https://www.linkedin.com/in/fatima-ezzahra-idbella/)
-- **GitHub:** [Fatimazahra-Idbella](https://github.com/Fatimazahra-Idbella)
-- **Email:** [adblafatmtalzhra@gmail.com](mailto:adblafatmtalzhra@gmail.com)
+## 🌌 Mon univers
 
 <div align="center">
 
-**Thanks for stopping by! Keep learning, keep building, and keep looking up.** 💗
+| 🔭 Astronomie | ♟️ Échecs & 🎮 Games | 🏁 Formule 1 |
+|:---:|:---:|:---:|
+| Nébuleuses, galaxies, ciels étoilés | Toujours en train d'apprendre de nouveaux jeux | **Red Bull Racing** 💙 · **Max Verstappen** · j'aime aussi Ferrari 🔴 |
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" alt="Pink-purple wave footer" />
+| 🥊 UFC | 🏍️ Moto & 🚗 Sportives | 💪 Bodybuilding |
+|:---:|:---:|:---:|
+| **Islam Makhachev**, mon fighter préféré | **Kawasaki** · **Porsche 911 GT3 RS** | Discipline, progression, constance |
+
+| 💼 Business | 🧑‍💻 Freelancing | 🧭 Exploration |
+|:---:|:---:|:---:|
+| Entreprendre et construire | Missions et projets indépendants | Voyages, découverte, curiosité |
+
+</div>
+
+<!--
+🎞️ GALERIE (à décommenter après avoir déposé tes GIFs dans assets/gifs/)
+
+<div align="center">
+<img src="assets/gifs/astronomie.gif" width="30%"/>
+<img src="assets/gifs/f1.gif" width="30%"/>
+<img src="assets/gifs/ufc.gif" width="30%"/>
+<br>
+<img src="assets/gifs/moto.gif" width="30%"/>
+<img src="assets/gifs/porsche.gif" width="30%"/>
+<img src="assets/gifs/echecs.gif" width="30%"/>
+</div>
+-->
+
+---
+
+## 📊 Statistiques GitHub
+
+<div align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Fatimazahra-Idbella&show_icons=true&hide_border=false&include_all_commits=true&count_private=true&title_color=f9a8d4&text_color=e9d5ff&icon_color=c084fc&bg_color=1a1025&border_color=f472b6" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fatimazahra-Idbella&layout=compact&title_color=f9a8d4&text_color=e9d5ff&bg_color=1a1025&border_color=f472b6" />
+<br>
+<img src="https://streak-stats.demolab.com?user=Fatimazahra-Idbella&background=1a1025&ring=f472b6&fire=c084fc&currStreakLabel=f9a8d4&sideLabels=e9d5ff&currStreakNum=fbcfe8&sideNums=fbcfe8&dates=c084fc&border=f472b6" />
+</div>
+
+## 🐍 Serpent de contributions
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/Fatimazahra-Idbella/Fatimazahra-Idbella/output/snake-pink.svg" alt="snake" />
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,6,20&height=120&section=footer&text=Keep%20exploring%20%E2%9C%A8&fontColor=ffffff&fontSize=26&animation=twinkling" width="100%"/>
 
 </div>
